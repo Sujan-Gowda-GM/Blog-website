@@ -1,0 +1,98 @@
+/* Container */
+.detail-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+  padding: 1rem;
+}
+
+/* Blog card */
+.detail-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  padding: 2rem;
+  width: 90%;
+  max-width: 700px;
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+
+/* Headings */
+.detail-heading {
+  font-size: 1.8rem;
+  color: #182848;
+  margin-bottom: 1rem;
+}
+
+.detail-title {
+  font-size: 1.5rem;
+  color: #4b6cb7;
+  margin-bottom: 1rem;
+}
+
+/* Content */
+.detail-content {
+  color: #333;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  text-align: justify;
+  margin-bottom: 1rem;
+}
+
+/* Author */
+.detail-author {
+  font-style: italic;
+  color: #888;
+  margin-bottom: 2rem;
+}
+
+/* Back button */
+.back-btn {
+  background-color: #4b6cb7;
+  color: white;
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.back-btn:hover {
+  background-color: #182848;
+  transform: scale(1.05);
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .detail-card {
+    padding: 1.2rem;
+  }
+
+  .detail-heading {
+    font-size: 1.5rem;
+  }
+
+  .detail-title {
+    font-size: 1.2rem;
+  }
+
+  .detail-content {
+    font-size: 1rem;
+  }
+}

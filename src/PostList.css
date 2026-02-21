@@ -1,0 +1,151 @@
+/* Basic layout */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f7f7f7;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #4b6cb7;
+  background: linear-gradient(to right, #182848, #4b6cb7);
+  color: white;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btns{
+  display: flex;
+  
+  align-items: center;
+  width: 15%;
+  max-width: 400px;
+  gap: 2rem;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.add-btn,.logout-btn {
+  background-color: #00b894;
+  border: none;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout-btn{
+  background-color: #B71C1C;
+}
+
+.add-btn:hover {
+  background-color: #019170;
+}
+
+/* Posts container */
+.post-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+/* Post card */
+.post-card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  transition: transform 0.3s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Post content */
+.post-title {
+  color: #182848;
+  margin-bottom: 0.5rem;
+}
+
+.post-snippet {
+  color: #555;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.post-author {
+  color: #888;
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+/* Buttons */
+.btn-group {
+  display: flex;
+  justify-content: space-between;
+  
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.btn-group button {
+ 
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.edit-btn {
+  background-color: #0984e3;
+}
+.edit-btn:hover {
+  background-color: #076dc1;
+}
+
+.read-btn {
+  background-color: #6c5ce7;
+}
+.read-btn:hover {
+  background-color: #5844d4;
+}
+
+.delete-btn {
+  background-color: #d63031;
+}
+.delete-btn:hover {
+  background-color: #b71c1c;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.8rem;
+  }
+
+  .post-container {
+    padding: 1rem;
+  }
+
+  .btn-group {
+    flex-direction: column;
+  }
+}

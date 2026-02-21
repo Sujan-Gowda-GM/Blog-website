@@ -1,0 +1,48 @@
+{
+  "posts": [
+    {
+      "id": "aab5",
+      "title": "The Power of Small Habits: How Tiny Changes Lead to Big Transformations",
+      "content": "When we think about improving our lives, it’s tempting to aim for a huge transformation — like deciding to run a marathon after years of inactivity, or reading 50 books a year when you haven’t finished one in months. While ambition is admirable, the truth is that consistency beats intensity every single time.\n\nLet’s take an example: brushing your teeth. It’s such a small action that it feels insignificant. But skip it for a few days and you’ll immediately notice the impact. The same applies to habits like saving a little money every week, spending 10 minutes reading before bed, or writing one paragraph a day. None of these actions feel life-changing in the moment, but they compound into remarkable results.\n\nThe Japanese concept of Kaizen captures this beautifully. It means “continuous improvement” — the idea that small, daily progress leads to long-term excellence. Athletes, artists, and entrepreneurs who master their craft don’t rely on motivation or one-time effort; they rely on systems built around daily discipline.\n\nTo build lasting habits, start small. Want to exercise more? Begin with five push-ups. Want to write a book? Start with a single paragraph. The key is to make it so easy that you can’t say no. Once momentum builds, you naturally expand.\n\nThe secret lies in identity. When you repeatedly act in alignment with who you want to become — even in the smallest way — you reinforce that identity. Each small action is a vote for the type of person you want to be.\n\nSo the next time you feel overwhelmed by your goals, remember this: You don’t need to do everything at once. You just need to start — and keep going.\n\nConsistency may not be glamorous, but it’s the quiet force that shapes extraordinary lives.",
+      "author": "Aarav Mehta"
+    },
+    {
+      "id": "caf2",
+      "title": "The Power of Consistency: The Secret Ingredient to Success",
+      "content": "In a world that celebrates instant results, we often forget that the real secret to success is consistency. Whether you’re learning a new skill, building a business, or improving your health, consistency is what separates dreamers from achievers.\n\nThink about it — even the smallest actions, when done regularly, create massive results over time. You don’t need to make huge leaps every day; small, steady progress matters more. Reading just 10 pages a day makes you finish over 15 books in a year. Doing 20 push-ups daily builds strength and discipline. Writing a few lines each day sharpens your creativity.\n\nConsistency also builds momentum. Once your daily habits become automatic, success becomes a by-product. The hardest part is not starting — it’s continuing when motivation fades. That’s where discipline takes over.\n\nSo, instead of chasing perfection, chase consistency. Because at the end of the day, it’s not what you do once in a while that shapes your life — it’s what you do every single day.",
+      "author": "Sujan Gowda"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "Sujan",
+      "email": "gowdasujan056@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "e278",
+      "username": "Gowda",
+      "email": "gowdasujan056@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "052d",
+      "username": "Vijayalakshmi",
+      "email": "manjuviji056@gmail.com",
+      "password": "manjuviji"
+    },
+    {
+      "id": "2925",
+      "username": "Ashwin",
+      "email": "ashwin@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "2e1e",
+      "username": "Manjunath",
+      "email": "manjunath@gmail.com",
+      "password": "manju"
+    }
+  ]
+}
